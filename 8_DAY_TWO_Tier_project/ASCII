@@ -1,0 +1,9 @@
+8_DAY_TWO_Tier_project/
+├── main.tf
+├── variables.tf
+├── outputs.tf
+└── envs/
+    ├── dev.tfvars
+    ├── testing.tfvars
+    ├── staging.tfvars
+    └── prod.tfvars
